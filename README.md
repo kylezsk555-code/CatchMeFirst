@@ -4,7 +4,11 @@
 
 **Before anyone else does.**
 
-Write with AI. Stand behind every sentence. Bring a rough idea, a paper or a draft. Catch Me First helps you develop a research question, draft your argument, check a survey before it goes out and catch unsupported claims before submission. Edits preserve your meaning. If there’s no substantive issue, you get the text without a critique.
+**Write with AI. Stand behind every sentence.**
+
+Read papers, explore ideas, shape a study and draft your paper with Catch Me First. It can write from your notes or revise your own text, then help you work through reviewer feedback.
+
+**Every draft gets an automatic check.** Catch Me First compares the wording with your intended meaning and the evidence you provide. It flags unsupported claims and missing sources, and skips the critique when there’s no substantive issue.
 
 ![A prior study challenges a novelty claim, a survey omits workload, and a causal claim needs narrowing](examples/catch-me-first.gif)
 
