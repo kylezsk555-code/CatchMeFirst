@@ -1,0 +1,15 @@
+# Build output
+dist/
+
+# System files
+.DS_Store
+.Rhistory
+
+# Private research files never belong in this repository
+research/
+*.pdf
+*.docx
+catch-me-first-project*.md
+*-mentor-project*.md
+.env
+.env.*
