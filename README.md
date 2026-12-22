@@ -14,6 +14,16 @@ Read papers, explore ideas, shape a study and draft your paper with Catch Me Fir
 
 *Fictional scenes based on the [four-day week example](examples/four-day-week.md).*
 
+## Get started
+
+[Download for Claude](https://github.com/kylezsk555-code/CatchMeFirst/releases/latest/download/catch-me-first.zip) · [Installation guide](#install) · [中文使用说明](README.zh-CN.md#安装)
+
+**Claude Code or Codex** · With Node.js 22.20 or later, run this in your project folder.
+
+```bash
+npx skills add kylezsk555-code/CatchMeFirst
+```
+
 <details>
 <summary>Read the animation transcript</summary>
 
@@ -67,7 +77,7 @@ Copy the entire [catch-me-first folder](skills/catch-me-first) into the appropri
 | [Claude Code](https://code.claude.com/docs/en/skills) | `~/.claude/skills/catch-me-first/` | `/catch-me-first` |
 | [Codex](https://learn.chatgpt.com/docs/build-skills) | `~/.agents/skills/catch-me-first/` | `$catch-me-first` |
 
-Alternatively, with [Skills CLI](https://github.com/vercel-labs/skills) and Node.js 22.20+:
+To install for all projects, use the [Skills CLI](https://github.com/vercel-labs/skills) with Node.js 22.20+:
 
 ```bash
 npx skills add kylezsk555-code/CatchMeFirst --skill catch-me-first -g

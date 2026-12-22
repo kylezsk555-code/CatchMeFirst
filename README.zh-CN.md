@@ -14,6 +14,16 @@
 
 *虚构案例，取材于[四天工作制示例](examples/four-day-week.zh-CN.md)。*
 
+## 快速安装
+
+[下载 Claude 安装包](https://github.com/kylezsk555-code/CatchMeFirst/releases/latest/download/catch-me-first.zip) · [详细安装说明](#安装) · [English guide](README.md#install)
+
+**Claude Code 或 Codex**　有 Node.js 22.20 或更高版本时，在项目目录运行
+
+```bash
+npx skills add kylezsk555-code/CatchMeFirst
+```
+
 <details>
 <summary>阅读动图文字版</summary>
 
@@ -67,7 +77,7 @@
 | [Claude Code](https://code.claude.com/docs/en/skills) | `~/.claude/skills/catch-me-first/` | `/catch-me-first` |
 | [Codex](https://learn.chatgpt.com/docs/build-skills) | `~/.agents/skills/catch-me-first/` | `$catch-me-first` |
 
-如果已有 Node.js 22.20 或以上版本，也可以用 [Skills CLI](https://github.com/vercel-labs/skills) 安装。
+若希望在所有项目中使用，可以通过 [Skills CLI](https://github.com/vercel-labs/skills) 全局安装。
 
 ```bash
 npx skills add kylezsk555-code/CatchMeFirst --skill catch-me-first -g
