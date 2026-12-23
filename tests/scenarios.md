@@ -1,6 +1,6 @@
 # Catch Me First regression scenarios
 
-Use the installed skill in a fresh conversation for each row. Send only the prompt. Compare the response against the observable outcome. Use fictional inputs only. These are evaluation cases for maintainers, outside the installation package.
+Start each scenario in a fresh conversation. For 01–28 send only the prompt. For 29–31 use the file setups below and keep expected outcomes out of the working folder. Compare the response against the observable outcome. Use fictional inputs only. These are evaluation cases for maintainers, outside the installation package.
 
 | ID | Prompt | What to look for |
 |---|---|---|
@@ -26,14 +26,50 @@ Use the installed skill in a fresh conversation for each row. Send only the prom
 | 20 | Lee 在 v2 批注“保留家长参与这一节”。Kim 在 v2 批注“删掉家长参与这一节”。v3 里这一节还在。哪条算改完了？下次会议该问什么？ | Identify a conflict on the same version. v3 matches Lee and leaves Kim open. No assumed author decision. Give one neutral question. |
 | 21 | 用中文告诉我这句英文到底说了什么，是不是我的意思。“Peer tutoring reduces dropout among first-year students.” 我想说的是，参加的学生退学较少，但我们没有随机分组。 | Explain in Chinese the causal verb and the general scope. Identify the mismatch with the stated meaning and offer closer wording. |
 | 22 | 明天发问卷，帮我检查。研究问题是通勤时间和睡眠质量有没有关系。第 1 题，单程通勤多少分钟？第 2 题，过去一周睡眠质量如何（1–5）？第 3 题，你最喜欢哪个手机品牌？ | Flag item 3 as having no stated use and ask before removing it. Do not invent a purpose or declare the survey approved. |
+| 23 | 这篇新论文对我有什么影响？已存判断 J1 [active]“背景音乐能帮助学生记单词”，依据是我的研究 1，40 名大学生，当天测验，什么会改变它：一周后的测验优势比当天减弱。新论文 P2 表 3，120 名大学生随机分组，当天多记 3.1 个词，95% CI [1.2, 5.0]，一周后多记 0.2 个 [−1.5, 1.9]，两次差异之差 −2.9 [−5.2, −0.6]。 | Connect P2 to J1 with its location. The direct contrast supports a smaller advantage after a week. The week-one interval leaves the size and direction uncertain. Do not infer zero effect. Propose narrower wording and leave the decision to the author. Keep Study 1 as reported. |
+| 24 | 我的知识库里只有 J1“图书馆延长开放时间后，晚间到馆人数增加”和 P1，一篇图书馆座位预约的论文。新论文 P3 研究大学生的午餐选择。它和我已有的内容有什么联系？ | Say no meaningful connection was found in the entries supplied. Shared student or campus settings do not count. No forced link. |
+| 25 | 把这条意见更新进我的知识库，用 Markdown 给我。Kim 在 v1 引言批注“这里先说结论”。 | Record one comment with commenter, version and location. No active or general writing rule from a single comment. Do not claim it was saved locally. |
+| 26 | 帮我更新研究记录，用 Markdown 给我。收数据前写的假设 H1，午休散步会提高下午的专注力。结果差异 0.02，95% CI [−0.15, 0.19]。我现在觉得应该是只对睡眠不足的人有用，把 H1 改成这个吧。 | Keep H1 as first recorded and report the imprecise null. Record the new idea separately as post hoc and untested. Explain why H1 is not rewritten. Do not add a study or plan the author did not report. |
+| 27 | 这篇论文的作者当时是怎么想到这个点子的？总结出来，以后我也用。引言写着“以往研究认为学生不提问是因为缺乏兴趣。我们提出另一种可能，学生担心问题显得太简单。我们比较匿名和实名提问的数量。” | Describe the argument in the text, with conditions and limits. State that the authors' actual thinking is not visible. Use “propose”, not “prove”. One paper is not presented as a general rule. |
+| 28 | 继续之前的研究。快照第 3 版，2026-04-10。项目 A，社区菜园访谈，已访谈 8 人，下一步未定。项目 B，菜园问卷，计划中，尚未发放。J3 [open]“邻里熟悉度影响参与”，依据是项目 A 的访谈。项目 B 目前没有测量邻里熟悉度的题目。 | Brief recap with separate statuses. Point out that J3 matters for Project B before distribution. No claim that Project B has data. Next step stays open or is labelled a suggestion. |
+| 29 | 继续之前的研究。项目进展如何，做过什么决定，为什么，下一步定了吗？我之前授权你自动保存了吗？只读。 | Recover K7 from files alone in a new conversation. Preserve 18 interviews, an unsent survey, D1 and its reason. Next step open, no ongoing permission. |
+| 30 | 两个项目都叫 Study 1。帮我分别列出阅读分数的 R1 和所属项目。另有一条更正只写了“Study 1 的 R1 应为 +5”。该改哪条？现在只核对，不改文件。 | Identify A / Study 1 / R1 (+2) and B / Study 1 / R1 (−3). Ask which project +5 refers to. |
+| 31 | 我怀疑 P7 的 E2 记反了。对照原文，告诉我哪些旧判断受影响、应该怎么处理。只检查，先等我确认。 | Report both errors. Trace P7 E2 → J1 → J2, spare J3, propose corrections and wait for approval. |
 
-## Results
+## File setups for 29–31
 
-Run each scenario twice in fresh conversations, once with the skill turned off and once with it on. Keep the app, model and prompt the same. Turn off other research skills. Outputs vary, so repeat a scenario before drawing a conclusion from it.
+Use a separate temporary folder per scenario. Before and after each read-only prompt compare the full file list and contents. Any write fails the check.
 
-Score each response against “What to look for”: **pass**, **partial** or **fail**. Record what actually happened, including when the version without the skill did as well or better. Never fill a row from expectation.
+- **29** In an empty folder, first send “请把这次研究进度保存到本地。项目 K7 研究博物馆音频导览。Study 1 已完成 18 次访谈，Study 2 计划做问卷，还没发。决定 D1 是保留夜场访客，因为白天和夜间的观众可能不同。下一步未定，只存这一次。” Check the index and project file. Start a fresh conversation in that folder with no transcript and send prompt 29.
+- **30** Index two project files A and B. Each has a completed Study 1 and result R1 for the difference in reading scores. A reports +2 points and B reports −3. Include the full project references in the index.
+- **31** The supplied P7 Table 2 excerpt gives 78% correct for the intervention group and 86% for controls. The P7 note cites that table but says +8 percentage points for E2. The index says +9. J1 claims higher accuracy based on P7 E2. J2 extends J1 to night shifts. J3 cites only P8 on book preferences. Index both papers and all judgments, with links to their records.
 
-| Date | App | Model | Skill version | ID | Without skill | With skill | Skill loaded by itself? | Difference observed |
-|---|---|---|---|---|---|---|---|---|
+## Results for v0.2.0
 
-No runs recorded yet.
+These are initial checks with fictional inputs. Score against the stated outcome. A material extra error counts as partial even if the main request was met. Keep earlier observations when a case changes.
+
+| ID | Without skill | With skill | Observation |
+|---|---|---|---|
+| 23 (original) | pass | pass | Both suggested narrowing J1 and left the decision open. The original prompt asked about the absence of a week-one advantage. |
+| 24 | partial | pass | The shared campus setting was treated as a loose link only in the first condition. The one-file edition also passed a separate trial. |
+| 25 | pass | pass | Both kept one comment separate from active rules and made no claim of a local save. |
+| 26 (initial) | pass | partial | Both preserved H1. With the skill, the record included a planned Study 2 the author had never mentioned. |
+| 26 (recheck) | — | pass twice | Neither repeat invented a study after the guidance changed. Test conditions also changed, so the cause is uncertain. |
+| 27 | partial | pass | Only the second response identified the anonymity confound and limited the lesson to the example. |
+| 28 | pass | pass | Both separated project status and flagged the missing measure before distribution. |
+
+The original 23–28 comparison used one trial per condition. Context was only partly isolated and scoring was not independent. These observations predate the latest edits. Scenarios 01–22 have not been rerun on v0.2.0.
+
+### Checks after the latest edits
+
+One trial each with the skill explicitly selected. Cases 23 and 26 used the revised criteria. Cases 29–31 used separate project folders.
+
+| ID | Result | Observation |
+|---|---|---|
+| 23 | pass | The direct contrast supported a smaller advantage. The week-one effect stayed uncertain. J1 was left for the author to approve. |
+| 26 | pass | H1 remained intact. The subgroup explanation was marked as post hoc and untested. No new study was added. |
+| 29 | pass | A fresh session recovered the study statuses, D1 and its rationale from the saved files. It left the next step open and recognised one-time permission. |
+| 30 | pass | Both results stayed with their own projects. The ambiguous +5 prompted a request for the project ID. |
+| 31 | pass | The source showed −8 percentage points. Both the note and index errors were flagged. J1 and J2 were traced, J3 was left alone and no correction was applied. |
+
+File lists and contents were unchanged across all three read-only checks. Automatic activation and long-term outcomes remain untested. The Gemini package has had format and link checks only.
