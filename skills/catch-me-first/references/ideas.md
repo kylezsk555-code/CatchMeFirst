@@ -8,7 +8,7 @@ Use any hunch already offered. If needed, ask for it alongside useful starting c
 
 ## 2. Collect clues from the papers
 
-Search relevant accessible project notes first for gaps, contradictory results, limitations and rejected ideas. Revisit a rejected direction only with a reason. Reopen original passages to verify claims. Label leads from notes as unverified when originals are missing. Look for:
+Search the knowledge base or other accessible notes first for gaps, contradictory results, limitations and rejected ideas. Revisit a rejected direction only with a reason. Reopen original passages to verify claims. Label leads from notes as unverified when originals are missing. Look for:
 
 - results that conflict
 - something discussed but not measured, or measured but not explained
@@ -69,4 +69,4 @@ Rival explanations and distinguishing design:
 Open decisions:
 ```
 
-Only the author confirms a framework. If evidence changes, reopen the question for them. When saving, record rejected alternatives and reasons in the decision history.
+Only the author confirms a framework. If evidence changes, reopen the question for them. When saving, record rejected alternatives with the reason and what would reopen them, using the entry format in [grow.md](grow.md).

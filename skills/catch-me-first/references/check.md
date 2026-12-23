@@ -65,4 +65,4 @@ When requested or when terms overlap or drift across papers, studies or chapters
 
 **Term and aliases | definition and source location | measure or observable evidence | level and timing | study or section | mismatch if any**
 
-Separate a change of label from a change of meaning. Do not merge constructs just because they correlate or sound alike. Mark missing definitions or measures as unknown. Where `project.md` lists confirmed concepts, use those as the baseline. For a simple edit, check silently and only flag consequential drift.
+Separate a change of label from a change of meaning. Do not merge constructs just because they correlate or sound alike. Mark missing definitions or measures as unknown. Where the project file lists confirmed concepts, use those as the baseline. For a simple edit, check silently and only flag consequential drift.

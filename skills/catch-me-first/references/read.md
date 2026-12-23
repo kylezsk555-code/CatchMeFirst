@@ -61,3 +61,7 @@ Add only what the paper supports:
 ## Compare several papers
 
 Compare relevant questions, theory, design, results including nulls, and limits. Explain whether differences in constructs, measures, samples or settings account for apparent disagreements. Use [check.md](check.md) F if terms overlap.
+
+## After reading
+
+If the author has a knowledge base, use [grow.md](grow.md) to connect a standard or close reading to saved work under question 7. Add an argument move only after a close reading. Skip both when screening.

@@ -40,7 +40,7 @@ After the meeting, process the notes with the steps above. Keep confirmed decisi
 
 ## Learn with permission
 
-Propose a reusable rule when the same concern recurs independently, when the author repeatedly makes the same edit, or when advice is explicitly general. Verify that similar wording really reflects the same underlying problem. Distinguish personal preference from general practice.
+Propose a reusable rule when the same concern recurs independently, when the author repeatedly makes the same edit, or when advice is explicitly general. Verify that similar wording really reflects the same underlying problem. Distinguish personal preference from general practice. If feedback bears on a saved judgment, use Evolve in [grow.md](grow.md).
 
 ```markdown
 - R3 [proposed, personal preference] Explain what is at stake before listing contributions.
