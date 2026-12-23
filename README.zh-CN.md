@@ -1,5 +1,7 @@
 # Catch Me First
 
+[![skills.sh 安装量](https://skills.sh/b/kylezsk555-code/catchmefirst)](https://skills.sh/kylezsk555-code/catchmefirst/catch-me-first)
+
 [English](README.md) · **简体中文** · [下载 Claude 安装包](https://github.com/kylezsk555-code/CatchMeFirst/releases/latest/download/catch-me-first.zip) · [安装说明](#安装)
 
 **在别人指出之前，先帮我发现。**

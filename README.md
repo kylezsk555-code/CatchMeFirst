@@ -1,5 +1,7 @@
 # Catch Me First
 
+[![Installs on skills.sh](https://skills.sh/b/kylezsk555-code/catchmefirst)](https://skills.sh/kylezsk555-code/catchmefirst/catch-me-first)
+
 **English** · [简体中文](README.zh-CN.md) · [Download for Claude](https://github.com/kylezsk555-code/CatchMeFirst/releases/latest/download/catch-me-first.zip) · [Install](#install)
 
 **Before anyone else does.**
