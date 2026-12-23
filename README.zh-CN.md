@@ -2,15 +2,11 @@
 
 [![skills.sh 安装量](https://skills.sh/b/kylezsk555-code/catchmefirst)](https://skills.sh/kylezsk555-code/catchmefirst/catch-me-first)
 
-[English](README.md) · **简体中文** · [下载 Claude 安装包](https://github.com/kylezsk555-code/CatchMeFirst/releases/latest/download/catch-me-first.zip) · [安装说明](#安装)
+[English](README.md) · **简体中文** · [安装](#安装) · [示例](examples/two-researchers.md#新论文)
 
-**在别人指出之前，先帮我发现。**
+**Skill 可以复制，研究判断力需要经年积累。**
 
-**用 AI 写，每一句都站得住。**
-
-从读文献、找方向、设计研究到写论文和回应审稿意见，Catch Me First 都能帮忙。给它笔记或研究框架，它可以直接起草正文，也能按导师或审稿人的反馈修改你的初稿。
-
-**每次起草和改写后，它都会自动核对原意和已有证据。** 哪句话说过了头，哪里还缺来源，它会具体指出。没有实质问题，就直接交稿。
+让你的研究拥有长期记忆。将顶刊论文背后的思考方式与自己的研究经验，沉淀为个人知识库，帮助你发现研究方向、挑战既有假设、撰写论文和核查证据。
 
 ![选题时发现已有类似研究，收数据前补上工作量题项，投稿前收窄因果结论](examples/catch-me-first.zh-CN.gif)
 
@@ -18,9 +14,9 @@
 
 ## 快速安装
 
-[下载 Claude 安装包](https://github.com/kylezsk555-code/CatchMeFirst/releases/latest/download/catch-me-first.zip) · [详细安装说明](#安装) · [English guide](README.md#install)
+[Claude ZIP](https://github.com/kylezsk555-code/CatchMeFirst/releases/latest/download/catch-me-first.zip) · [Gemini ZIP](https://github.com/kylezsk555-code/CatchMeFirst/releases/latest/download/catch-me-first-gemini.zip) · [通用 Markdown](https://github.com/kylezsk555-code/CatchMeFirst/releases/latest/download/catch-me-first-any-ai.md) · [详细安装说明](#安装)
 
-**Claude Code 或 Codex**　有 Node.js 22.20 或更高版本时，在项目目录运行
+**Claude Code / Codex** · Node.js 22.20+
 
 ```bash
 npx skills add kylezsk555-code/CatchMeFirst
@@ -35,11 +31,50 @@ npx skills add kylezsk555-code/CatchMeFirst
 
 </details>
 
-**读文献 → 想方向 → 写论文 → 查证据 → 改稿件**
+## 同一篇论文，不同的回答
 
-从任意一步开始，用你习惯的语言提问。无需建库、填写研究档案或配置 API 密钥。
+两位研究者用同一个 skill，问同一句话：“这篇论文对我有什么影响？”新论文发现，提醒短信起初能提高志愿者出勤，后来增幅缩小了。
 
-## 这句话真的能写吗？
+| | 知识库里已有 | skill 指出 |
+|---|---|---|
+| **Mina** | “提醒能让志愿者持续参加”，依据是三周的数据 | 收窄这个判断，并在下一项研究开始前考虑增加更晚的测量 |
+| **Tomas** | 一个放弃过的想法，当时没办法区分两种解释 | 论文提出可比较两种解释预测的时间变化，这个想法值得重看 |
+
+skill 文件一模一样，不同的是每个人存下的内容。[查看完整示例](examples/two-researchers.md#新论文)，数据均为虚构。
+
+## 它怎样和你一起积累
+
+| | 会做什么 | 不会做什么 |
+|---|---|---|
+| **Connect 连接** | 拿新论文对照你存过的内容，看它支持、反驳或改变了什么，有没有让旧想法重新值得考虑 | 硬凑联系。最多列三条，没有就直说 |
+| **Learn 学习** | 记下一篇论文怎样论证、这种方法适合什么情况、有什么局限 | 声称知道作者当时怎么想 |
+| **Evolve 进化** | 有了新证据、新结果或新反馈时，指出哪些旧判断需要重看 | 擅自改你的判断，或看过结果后改写原假设 |
+
+判断和写作规则的每次改动都由你决定。原来的说法和修改理由都会保留。
+
+**从手上有的材料开始**
+
+> 用这些论文和我的笔记，帮我建一个研究知识库。
+
+> 这篇新论文对我有什么影响？
+
+> 这是我的研究结果。哪些旧判断需要重看？
+
+所有内容都以普通的 Markdown 文件存在你自己的文件夹里，可以直接看、直接改，也能带到别的 AI 应用。
+
+```text
+research/
+├── index.md        总索引，每篇论文、每项研究、每条判断一行
+├── judgments.md    判断、论证方法和放弃的想法，附理由
+├── projects/       每项研究的设计、结果和决定
+├── notes/          文献笔记
+├── feedback.md     收到的意见和处理情况
+└── my-rules.md     经你同意的写作规则
+```
+
+## 不建知识库也能用
+
+只有一句话或一份草稿，也可以直接开始。**每次起草和改写后，它都会自动核对原意和已有证据。** 没有实质问题，就直接交稿，不附一堆批评。
 
 > “四天工作制让员工更快乐。”
 
@@ -51,58 +86,65 @@ npx skills add kylezsk555-code/CatchMeFirst
 
 **建议稿**　两家公司的员工在改为四天工作制后报告了更高的工作满意度。另一项随机实验在六个月后未检出两组工作满意度的显著差异。
 
-## 直接试试
-
 | 手上的材料 | 可以这样问 |
 |---|---|
 | 一句没把握的英文 | 用中文告诉我这句话到底说了什么，是不是我的意思。 |
 | 一句话和对应论文 | [哪些词超出了原文证据？](examples/four-day-week.zh-CN.md)帮我改成证据能支持的最强表述。 |
-| 两轮批注和新稿 | [哪些导师意见真的冲突？](examples/feedback.md)解释含糊的批注，列出已落实的修改，再给我一页下次开会用的提纲。 |
-| 修改过的研究设计 | [哪里还在沿用旧设计？](examples/revision.md)只检查正式研究的改动，保留预研究的真实记录。 |
+| 笔记或提纲 | 根据我的笔记起草这一节。 |
+| 问卷或访谈提纲 | 下周开始收数据，有什么现在不问以后会后悔？ |
+| 两轮批注和新稿 | [哪些导师意见真的冲突？](examples/feedback.md)列出已落实的修改，再给我一页下次开会用的提纲。 |
+| 修改过的研究设计 | [哪里还在沿用旧设计？](examples/revision.md) |
 
-它还可以从已有笔记寻找研究方向，按需对照概念与量表，或在收数据前检查问卷和访谈提纲。多项研究会分开记录计划与实际进度。重复出现的反馈可以成为候选写作规则，是否采用由你决定。
+用你习惯的语言提问就行。
 
 ## 安装
 
-**Claude 网页版或桌面版**
+按你用的应用，选一个文件。
 
-1. [下载 catch-me-first.zip](https://github.com/kylezsk555-code/CatchMeFirst/releases/latest/download/catch-me-first.zip)。在 [Releases](https://github.com/kylezsk555-code/CatchMeFirst/releases/latest) 页面请选同名附件，避免下载 GitHub 自动生成的 Source code 压缩包。
-2. 如有需要，先在设置中开启代码执行和文件创建。选择 **Plugins → Add → Upload plugin**，上传 ZIP。旧界面可从 **Customize → Skills → + → Create skill → Upload a skill** 进入。团队工作区可能限制上传。[Claude 官方说明](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
-3. 新建对话，附上论文或粘贴示例，直接提问。
-
-**Claude Code 或 Codex**
-
-复制完整的 [catch-me-first 文件夹](skills/catch-me-first)，确保目标文件夹内第一层就是 `SKILL.md`。
-
-| 应用 | 个人安装位置 | 需要时直接调用 |
+| 你用的应用 | 用这个 | 目前核对过 |
 |---|---|---|
-| [Claude Code](https://code.claude.com/docs/en/skills) | `~/.claude/skills/catch-me-first/` | `/catch-me-first` |
-| [Codex](https://learn.chatgpt.com/docs/build-skills) | `~/.agents/skills/catch-me-first/` | `$catch-me-first` |
+| **Claude** 网页版或桌面版 | [catch-me-first.zip](https://github.com/kylezsk555-code/CatchMeFirst/releases/latest/download/catch-me-first.zip) | 安装包格式 |
+| **Claude Code** 或 **Codex** | 下面的命令 | 格式和安装 |
+| **Gemini** 网页版 | [catch-me-first-gemini.zip](https://github.com/kylezsk555-code/CatchMeFirst/releases/latest/download/catch-me-first-gemini.zip) | 安装包格式，尚未在 Gemini 中试用 |
+| **其他能上传文件的 AI** | [catch-me-first-any-ai.md](https://github.com/kylezsk555-code/CatchMeFirst/releases/latest/download/catch-me-first-any-ai.md) | 单文件版试用一次 |
 
-若希望在所有项目中使用，可以通过 [Skills CLI](https://github.com/vercel-labs/skills) 全局安装。
+三个文件的指引内容相同。请下载上面的同名文件，不要选 GitHub 自动生成的 Source code 压缩包。[测试结果与局限](tests/scenarios.md)
+
+**Claude 网页版或桌面版**　如有需要，先在设置中开启代码执行和文件创建。进入 **Plugins → Add → Upload plugin**，选择 ZIP。旧界面在 **Customize → Skills → Upload**。团队工作区可能限制上传。[Claude 官方说明](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
+
+**Claude Code 或 Codex**　有 Node.js 22.20 或更高版本时，在项目目录运行。想在所有项目中使用，末尾加 `-g`。
 
 ```bash
-npx skills add kylezsk555-code/CatchMeFirst --skill catch-me-first -g
+npx skills add kylezsk555-code/CatchMeFirst --skill catch-me-first
 ```
 
-**ChatGPT 网页版**　能否[上传自定义 Skill](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)取决于工作区和权限。当前安装包尚未在该平台实测。
+也可以把 [catch-me-first 文件夹](skills/catch-me-first)复制到 `~/.claude/skills/`（[Claude Code](https://code.claude.com/docs/en/skills)）或 `~/.agents/skills/`（[Codex](https://learn.chatgpt.com/docs/build-skills)）。Cursor、GitHub Copilot 等能读取 `SKILL.md` 格式的应用应当也能用同一个文件夹，但尚未测试。
 
-## 换个对话，继续研究
+**Gemini**　在 gemini.google.com 打开 **Customize → Skills → Create → Upload**，选择 Gemini 版 ZIP。[Gemini 官方说明](https://support.google.com/gemini/answer/17094296)
 
-说一句“保存我的研究进度”。能访问项目目录时，Skill 会按需把文件保存在项目内的 `research/` 下。网页端无法直接访问文件夹时，可以导出一份 `catch-me-first-project.md`，下载或复制保存。下次附上最新版，说“继续之前的研究”即可。要核对原句时，请再次提供对应原文。
+**其他 AI**　上传 `.md` 文件，写“请按附件 Catch Me First 的说明帮我”，再接上你的问题。它不会自动启用，每个新对话都要重新附上，或长期放在项目里。如果你的 ChatGPT 工作区允许[上传 skill](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)，也可以试试 `catch-me-first.zip`，目前尚未测试。
 
-进度文件记录保存偏好、研究决定、反馈状态、生效和候选规则、证据位置与下一步。不同项目分开保存。是否保存由你决定，仅安装 Skill 不会自动建立跨对话记忆。
+## 保存进度，下次继续
 
-## 隐私与局限
+**能读写文件夹时**，例如在 Claude Code 或 Codex 里，说“保存我的研究进度”。skill 会写入项目内的 `research/`，下次直接读取。
 
-- Skill 本身只含说明文件，没有独立服务器。你使用的 AI 服务会处理所提供的内容。请先移除敏感信息，核对研究伦理要求，并将研究文件保存在私人目录。
-- 正式引用前请核对原文。缺少全文、无法辨认的页面或读不到的 Word 批注都会限制核查范围。新颖性判断只覆盖实际检索的范围。
-- 主要依据社会科学和管理学研究习惯设计，不代跑统计模型或排版稿件。请遵守学校和期刊对使用及披露 AI 的规定。
+**不能读写文件夹时**，说“导出我的研究进度”，你会得到一份 `catch-me-first-project.md`。自己保存好，下次附上最新版，说“继续之前的研究”。
+
+只安装 skill 不会产生记忆，你开口之前它什么都不会存。请只存结果摘要，不要存参与者的原始数据，也不要把 `research/` 放进公开仓库。
+
+## 它需要什么，做不到什么
+
+- **要核对证据，请附上原文。** 有全文，才能核对说法、数字和引文。只有摘要或链接时，它只按能读到的部分判断，其余标为未核实。起草、改稿和处理反馈不一定需要论文。
+- **它会出错。** 存下的笔记也可能带着错误一直传下去。每条内容会标明是原文发现、作者观点还是推论，但正式引用前请重新打开原文。
+- **它只知道你存过的和它搜到的。** 它并不了解整个领域。“这次没搜到”不等于“没人做过”。
+- **它帮你积累判断的依据，不能代替你判断。** 用它能否提升判断力，我们没有测试过。
+- **最适合**社会科学和管理学的实证研究，包括问卷、实验和访谈。其他学科也可以用来读文献、改稿和处理反馈，方法建议请自行判断。它不跑统计、不核对数学证明，也不排版稿件。
+- **隐私**　skill 只含说明文件，没有服务器。你使用的 AI 服务会处理你提供的内容。请先移除敏感信息，并遵守研究伦理要求和期刊的 AI 使用披露规定。
 
 <details>
 <summary>方法来源与延伸阅读</summary>
 
-以下文章介绍选题与写作方法。用于自己的论文时，请先核对原文。
+选题与写作部分参考了以下公开发表的方法文章。文章作者没有参与本项目。用于自己的论文时，请先核对原文。
 
 - Davis (1971). [That’s Interesting!](https://doi.org/10.1177/004839317100100211)
 - Alvesson & Sandberg (2011). [Generating Research Questions Through Problematization](https://doi.org/10.5465/amr.2009.0188)

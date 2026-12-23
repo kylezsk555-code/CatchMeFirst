@@ -2,15 +2,11 @@
 
 [![Installs on skills.sh](https://skills.sh/b/kylezsk555-code/catchmefirst)](https://skills.sh/kylezsk555-code/catchmefirst/catch-me-first)
 
-**English** · [简体中文](README.zh-CN.md) · [Download for Claude](https://github.com/kylezsk555-code/CatchMeFirst/releases/latest/download/catch-me-first.zip) · [Install](#install)
+**English** · [简体中文](README.zh-CN.md) · [Install](#install) · [Example](examples/two-researchers.md)
 
-**Before anyone else does.**
+**Skills can be copied. Research judgment takes years.**
 
-**Write with AI. Stand behind every sentence.**
-
-Read papers, explore ideas, shape a study and draft your paper with Catch Me First. It can write from your notes or revise your own text, then help you work through reviewer feedback.
-
-**Every draft gets an automatic check.** Catch Me First compares the wording with your intended meaning and the evidence you provide. It flags unsupported claims and missing sources, and skips the critique when there’s no substantive issue.
+Give your research a long-term memory. Turn the reasoning behind top-journal papers and the lessons from your own research into a personal knowledge base that helps you discover ideas, challenge assumptions, write papers and check evidence.
 
 ![A prior study challenges a novelty claim, a survey omits workload, and a causal claim needs narrowing](examples/catch-me-first.gif)
 
@@ -18,9 +14,9 @@ Read papers, explore ideas, shape a study and draft your paper with Catch Me Fir
 
 ## Get started
 
-[Download for Claude](https://github.com/kylezsk555-code/CatchMeFirst/releases/latest/download/catch-me-first.zip) · [Installation guide](#install) · [中文使用说明](README.zh-CN.md#安装)
+[Claude ZIP](https://github.com/kylezsk555-code/CatchMeFirst/releases/latest/download/catch-me-first.zip) · [Gemini ZIP](https://github.com/kylezsk555-code/CatchMeFirst/releases/latest/download/catch-me-first-gemini.zip) · [Any AI (Markdown)](https://github.com/kylezsk555-code/CatchMeFirst/releases/latest/download/catch-me-first-any-ai.md) · [Installation guide](#install)
 
-**Claude Code or Codex** · With Node.js 22.20 or later, run this in your project folder.
+**Claude Code / Codex** · Node.js 22.20+
 
 ```bash
 npx skills add kylezsk555-code/CatchMeFirst
@@ -35,11 +31,50 @@ npx skills add kylezsk555-code/CatchMeFirst
 
 </details>
 
-**Read → Think → Write → Check → Revise**
+## Same paper, different answers
 
-Start anywhere. Ask in your own language. No project setup, profile or API key required.
+Two researchers ask the same skill, “What does this paper change for me?” The new paper finds that reminder messages raise volunteer attendance at first, then the gain shrinks.
 
-## Can I really write this?
+| | Already in the knowledge base | What the skill points out |
+|---|---|---|
+| **Mina** | “Reminders keep volunteers coming back,” based on three weeks of data | Narrow the claim. Add a later measurement to the next study before it starts. |
+| **Tomas** | An idea dropped because two explanations could not be told apart | The paper suggests comparing what each explanation predicts over time. The idea may be worth revisiting. |
+
+The skill file is identical. What each person has saved is not. [See the full example](examples/two-researchers.md), with fictional data.
+
+## How it grows with you
+
+| | What it does | What it will not do |
+|---|---|---|
+| **Connect** | Checks a new paper against your saved work. Does it support, contradict or change something, or reopen an old idea? | Force a link. It reports three at most, or says there are none. |
+| **Learn** | Notes how a paper builds its argument, when that approach fits and where it falls short | Claim to know how the authors thought |
+| **Evolve** | Shows which earlier judgments need another look when new evidence, results or feedback arrive | Change a judgment without you, or rewrite a hypothesis after seeing the results |
+
+You approve every change to a judgment or writing rule. The earlier wording and the reason stay on record.
+
+**Start with what you have**
+
+> Build a research knowledge base from these papers and my notes.
+
+> What does this new paper change for me?
+
+> Here are my results. Which earlier judgments need another look?
+
+Everything is saved as plain Markdown files in your own folder, so you can read them, edit them and take them to another AI app.
+
+```text
+research/
+├── index.md        one line for every paper, study and judgment
+├── judgments.md    claims, argument moves and rejected ideas, with reasons
+├── projects/       design, results and decisions for each study
+├── notes/          paper notes
+├── feedback.md     comments and what happened to them
+└── my-rules.md     writing rules you approved
+```
+
+## Use it without a knowledge base
+
+You can also start with one sentence or one draft. **Every draft it writes or revises gets an automatic check** against your intended meaning and the evidence you provide. If nothing substantive is wrong, you get the text without a critique.
 
 > “A four-day week makes employees happier.”
 
@@ -51,58 +86,65 @@ Start anywhere. Ask in your own language. No project setup, profile or API key r
 
 **Suggested wording** — Employees in two firms reported higher job satisfaction after the change. A separate randomised trial detected no significant difference in job satisfaction between groups at six months.
 
-## Try it with your own work
-
 | Bring | Ask |
 |---|---|
-| An English sentence I’m unsure about | Explain in Chinese what this sentence actually says. Does it match what I meant? |
+| A sentence you’re unsure about | What am I actually claiming here? Explain it in plain words and tell me if it matches what I mean. |
 | A sentence and its sources | [Which words go beyond the evidence?](examples/four-day-week.md) Give me the strongest wording I can defend. |
-| Two rounds of comments and a new draft | [Which comments conflict?](examples/feedback.md) Explain the vague ones, show what I fixed, and give me one page for my next meeting. |
-| A changed research design | [Where does the old design still appear?](examples/revision.md) Check the main study and preserve the pilot history. |
+| Notes or an outline | Draft this section from my notes. |
+| A survey or interview guide | I start collecting data next week. What would I regret not asking? |
+| Two rounds of comments and a new draft | [Which comments conflict?](examples/feedback.md) Show what I fixed and give me one page for my next meeting. |
+| A changed research design | [Where does the old design still appear?](examples/revision.md) |
 
-You can also explore gaps in saved notes, compare constructs and measures, or check an interview guide before collecting data. Plans and completed work stay separate for each study. You decide which recurring comments become writing rules.
+Ask in your own language.
 
 ## Install
 
-**Claude web or desktop**
+Pick one file for the app you use.
 
-1. [Download catch-me-first.zip](https://github.com/kylezsk555-code/CatchMeFirst/releases/latest/download/catch-me-first.zip) from [Releases](https://github.com/kylezsk555-code/CatchMeFirst/releases/latest). Choose the named attachment, not GitHub’s source archive.
-2. Enable code execution and file creation in Settings if needed. In **Plugins → Add → Upload plugin**, choose the ZIP. If you see **Customize → Skills**, use **+ → Create skill → Upload a skill**. Workspace policies can limit uploads. [Claude instructions](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
-3. Start a new chat, attach a paper or paste an example, and ask a question.
-
-**Claude Code or Codex**
-
-Copy the entire [catch-me-first folder](skills/catch-me-first) into the appropriate location, keeping `SKILL.md` directly inside it.
-
-| App | Personal location | Optional direct call |
+| Your app | Use this | Checked so far |
 |---|---|---|
-| [Claude Code](https://code.claude.com/docs/en/skills) | `~/.claude/skills/catch-me-first/` | `/catch-me-first` |
-| [Codex](https://learn.chatgpt.com/docs/build-skills) | `~/.agents/skills/catch-me-first/` | `$catch-me-first` |
+| **Claude** web or desktop | [catch-me-first.zip](https://github.com/kylezsk555-code/CatchMeFirst/releases/latest/download/catch-me-first.zip) | Package format |
+| **Claude Code** or **Codex** | The command below | Format and installation |
+| **Gemini** web | [catch-me-first-gemini.zip](https://github.com/kylezsk555-code/CatchMeFirst/releases/latest/download/catch-me-first-gemini.zip) | Package format. Not yet tried in Gemini |
+| **Any other AI chat** that accepts a file | [catch-me-first-any-ai.md](https://github.com/kylezsk555-code/CatchMeFirst/releases/latest/download/catch-me-first-any-ai.md) | One trial of the attached file |
 
-To install for all projects, use the [Skills CLI](https://github.com/vercel-labs/skills) with Node.js 22.20+:
+All three files carry the same guidance. Use the named files, not GitHub’s “Source code” archive. [Test results and their limits](tests/scenarios.md)
+
+**Claude web or desktop** — Turn on code execution and file creation in Settings if needed. Go to **Plugins → Add → Upload plugin** and choose the ZIP. In older layouts, use **Customize → Skills → Upload**. A workspace may restrict uploads. [Claude instructions](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
+
+**Claude Code or Codex** — With Node.js 22.20 or later, run this in your project folder. Add `-g` to install for all projects.
 
 ```bash
-npx skills add kylezsk555-code/CatchMeFirst --skill catch-me-first -g
+npx skills add kylezsk555-code/CatchMeFirst --skill catch-me-first
 ```
 
-**ChatGPT web** — [Skill uploads](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) depend on your workspace and permissions. This package has not been tested there.
+You can also copy the [catch-me-first folder](skills/catch-me-first) to `~/.claude/skills/` for [Claude Code](https://code.claude.com/docs/en/skills) or `~/.agents/skills/` for [Codex](https://learn.chatgpt.com/docs/build-skills). Other apps that read the `SKILL.md` format, such as Cursor and GitHub Copilot, should accept the same folder, but this has not been tested.
 
-## Continue in a new chat
+**Gemini** — On gemini.google.com, open **Customize → Skills → Create → Upload** and choose the Gemini ZIP. [Gemini instructions](https://support.google.com/gemini/answer/17094296)
 
-Ask “Save my research progress.” With folder access, the skill saves only what you need under `research/` in your project. Without folder access, ask for one portable `catch-me-first-project.md` file. Download it or copy the supplied Markdown. Attach the latest copy next time and say “Continue my research.” If you need a quote verified, attach the source again.
+**Any other AI** — Attach the `.md` file and write “Follow the attached Catch Me First guide,” then your question. It does not load by itself, so attach it in each new chat or keep it in a project. ChatGPT users whose workspace allows [skill uploads](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) can try `catch-me-first.zip` instead. This has not been tested.
 
-The file keeps your saving preference, decisions, relevant feedback, approved and proposed rules, evidence locations and next steps. Separate projects use separate files. Saving is optional. Installing the skill alone does not create persistent project memory.
+## Keep your progress
 
-## Privacy and limits
+**With folder access**, for example in Claude Code or Codex, say “Save my research progress.” The skill writes to `research/` in your project and reads it back next time.
 
-- The skill contains instructions only and runs no server. Your AI provider processes what you share. Remove sensitive information, check research approvals and keep your research files private.
-- Check the source before citing. A missing paper, unreadable page or inaccessible Word comment limits what can be verified. Searches cover only the sources consulted.
-- Designed around social science and management. It does not fit statistical models or typeset manuscripts. Follow your institution’s and journal’s AI disclosure rules.
+**Without folder access**, say “Export my research progress.” You get one file, `catch-me-first-project.md`. Keep it, attach the latest copy next time and say “Continue my research.”
+
+Installing the skill does not create a memory. Nothing is saved until you ask. Store summaries of your results, never raw participant data, and keep `research/` out of public repositories.
+
+## What it needs, and what it can’t do
+
+- **Give it the source to check evidence.** With the full text it can check wording, numbers and quotations. With an abstract or a link, it judges only what it could read and marks the rest as unverified. Drafting, revising and handling feedback do not always need papers.
+- **It can be wrong.** Saved notes can carry mistakes forward. Entries are labelled as found in the source, argued by its authors or inferred, but reopen the original before you cite it.
+- **It knows only what you save and what it searches.** It does not know your whole field. “Not found in this search” does not mean “nobody has done it”.
+- **It supports your judgment.** It does not replace it, and we have not tested whether using it improves it.
+- **Best fit:** empirical social science and management research, including surveys, experiments and interviews. Reading, revising and feedback can help in other fields, but judge the methods advice for yourself. It does not run statistics, check mathematical proofs or typeset manuscripts.
+- **Privacy:** the skill is instructions only and runs no server. Your AI provider processes what you share. Remove sensitive information, and follow your ethics approval and your journal’s AI disclosure rules.
 
 <details>
 <summary>Method sources and further reading</summary>
 
-These papers inform the guidance on ideas and writing. Read the originals before citing them in your manuscript.
+These published method papers inform the guidance on ideas and writing. Their authors are not involved in this project. Read the originals before citing them.
 
 - Davis (1971). [That’s Interesting!](https://doi.org/10.1177/004839317100100211)
 - Alvesson & Sandberg (2011). [Generating Research Questions Through Problematization](https://doi.org/10.5465/amr.2009.0188)
@@ -114,6 +156,6 @@ These papers inform the guidance on ideas and writing. Read the originals before
 
 ## Feedback and license
 
-[Open an issue](https://github.com/kylezsk555-code/CatchMeFirst/issues) with your app, a fictional or redacted prompt, expected result and actual result. Omit private drafts, participant data and copyrighted text.
+[Open an issue](https://github.com/kylezsk555-code/CatchMeFirst/issues) with your app, a fictional or redacted prompt, the expected result and the actual result. Omit private drafts, participant data and copyrighted text.
 
 [MIT](LICENSE)
